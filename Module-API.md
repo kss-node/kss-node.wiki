@@ -26,6 +26,18 @@ Parses a string of CSS to generate a styleguide. As with `traverse()`, the callb
     	styleguide.section('2.1.1')                     // <KssSection>
     });
 
+## Options
+
+There a couple of extra options (why not?) you can pass to `kss.traverse`, `kss.parse` etc. which will effect the output generated:
+
+* **mask**: Use a regex or string (e.g. `*.less|*.css`) to only parse files matching this value.
+
+* **markdown**: `kss-node` supports built-in Markdown formatting of its documentation, thanks to [marked](https://github.com/chjj/marked). It's disabled by default, but you can enable it by adding `markdown: false` to the options object.
+
+* **multiline**: As far as the parser is concerned, all but the last two paragraphs (separated by two line breaks) in a block are considered to be part of the description. In the case you don't have any modifiers but a large description it'll try to pick up this scenario. This setting's enabled by default, but you can disable it by adding `multiline: false` to your options.
+
+* **typos**: Thanks to [natural](https://github.com/NaturalNode/natural), `kss-node` can parse keywords phonetically rather then by their string value. In short: make a typo and the library will do its best to read it anyway. Enable this by setting `typos` to true in the options object.
+
 ## kss.KssStyleguide
 
 This class contains all of the  for the data returned by `kss.traverse`, and an instance of this is the second parameter provided in its callback. For the time being, it offers one method which is used to access each styleguide section:
