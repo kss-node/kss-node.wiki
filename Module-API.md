@@ -1,4 +1,4 @@
-# kss-node
+# kss-node Module API
 
 `require('kss')` returns two functions and three classes. In most cases, you'll only need to use `kss.traverse()` directly, but you may need `kss.parse()` at some stage.
 
