@@ -1,3 +1,3 @@
 Welcome to the kss-node wiki!
 
-* [Module API](Module-API)
+* [Module API](wiki/Module-API)
