@@ -13,8 +13,57 @@ Chances are things aren't quite right &ndash; for one, you'll want to modify the
 
 In this new directory you'll find a file called `index.html`. This is the main template file, used to generate all of your styleguide pages. There's also a directory called `public`, which is copied over to your generated styleguide and helpful for including external assets such as images or javascript files. Play around with these, and once you've made your changes, you can just use the `--template` flag to substitude the default template with your own:
 
-	kss-node [Stylesheet Directory] [Output Directory] --css [Main CSS File] --template [Template Directory]
+    kss-node [Stylesheet Directory] [Output Directory] --css [Main CSS File] --template [Template Directory]
 
 ## Handlebars Helpers
 
-Soon...
+Thanks to Handlebars, it's quick to get your own templates together. For example, here's what you could use to create a navigation bar for your styleguide:
+
+``` html
+<ul>
+    {{#eachRoot}}
+        <li><a href="section-{{reference}}.html">{{reference}}: {{header}}</a></li>
+    {{/eachRoot}}
+</ul>
+```
+
+To loop over each of the sections under this page and output their header/description, you could use:
+
+``` html
+{{#eachSection rootNumber}}
+    <h1>{{header}}</h1>
+    {{html description}}
+{{/eachSection}}
+```
+
+Put simply, `{{#eachSection rootNumber}}` will "loop" over each section on the current page. You could reference
+a specific section by using `{{#section "1.1"}}` too. Inside the section loop, you can use the following (to name a few):
+
+* `{{header}}` - The title of this section.
+* `{{html description}}` - The Markdown-formatted description for this section.
+* `{{html markup}}` - The markup example for this section, as HTML.
+* `{{markup}}` - The escaped markup example for this section.
+* `{{reference}}` - The reference number for this section.
+* `{{#eachModifier}}` - Another loop, for each modifier in this section.
+
+Going deeper, you could output the description and examples for each modifier like so:
+
+``` html
+{{#eachSection rootNumber}}
+    <h1>{{header}}</h1>
+    {{html description}}
+
+    {{#eachModifier}}
+        <div class="modifier">
+            <h1>{{name}}</h1>
+            {{html description}}
+
+            <div class="example">
+                {{modifierMarkup}}
+            </div>
+        </div>
+    {{/eachModifier}}
+{{/eachSection}}
+```
+
+Check out the [default template](https://github.com/hughsk/kss-node/blob/master/lib/template/index.html) for a complete example in action.
