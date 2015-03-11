@@ -66,4 +66,4 @@ Going deeper, you could output the description and examples for each modifier li
 {{/eachSection}}
 ```
 
-Check out the [default template](https://github.com/hughsk/kss-node/blob/master/lib/template/index.html) for a complete example in action.
+Check out the [handlebars template](https://github.com/kss-node/kss-node/blob/master/generators/handlebars/template/index.html) for a complete example in action.
