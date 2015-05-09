@@ -53,7 +53,7 @@ $ eslint file.js
 $ which eslint
 myNewProject/node_modules/.bin/eslint
 ```
-As you can see, the eslint that will be used is the one in myNewProject/node_modules/.bin. Sweet.
+As you can see, the eslint that will be used is the one in `myNewProject/node_modules/.bin`. Sweet.
 
 ## Installing a bunch of node modules in a project
 If you are going to install more than one node module in a project, you should get into the habit of creating a package.json file per project. The package.json file is a way to keep track of all the software you install for a project and makes it really easy to re-install them.
