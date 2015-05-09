@@ -78,7 +78,10 @@ If you don't like the way the style guide looks, you have a few options:
 1. Help make the default template look better. Seriously, we could use some help and it's not that hard!
 2. Create a clone of the default template with `npm --init` which will create a copy of the default template in a new styleguide-template folder. You can then edit those template files and tell kss-node to use your new template with `npm --template path/to/styleguide-template [etc]`
 3. Find a 3rd-party kss-node template to use. Here are a few:
-    - [have a kss-node template you'd like to share? Add a link to it here.]
+    - https://github.com/htanjo/kss-node-template
+    - https://github.com/RobLoach/kss-bootstrap
+    - https://github.com/1026/kss-node-template-such-as-github
+    - [Have a kss-node template you'd like to share? Add a link to it here.]
 
 ## Sharing your results
 Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page](wiki/KSS-style-guide-examples).
