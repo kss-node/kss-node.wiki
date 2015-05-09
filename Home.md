@@ -1,6 +1,6 @@
 Welcome to the kss-node wiki!
 
-* [kss-node Quick Start Guide](wiki/kss-node-quick-start-guide)
+* [Quick Start Guide](wiki/quick-start-guide)
   * Writing KSS comments: [Annotated KSS spec](https://github.com/kss-node/kss/blob/spec/SPEC.md) (external link)
   * [npm Quick Start Guide](wiki/npm-quick-start-guide)
 * [Creating Custom Templates](wiki/Using-custom-templates)
