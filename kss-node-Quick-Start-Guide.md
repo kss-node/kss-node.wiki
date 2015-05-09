@@ -1,8 +1,8 @@
 `kss-node` is easy to use and easy to set up. All you need is some CSS (or Sass or LESS or Stylus…) and some HTML. Oh, and Node.js' npm command.
 
-If you've never used Node.js, you should read the [npm Quick Start Guide](npm-Quick-Start-Guide). Feel free to skip over the bits you already know. But the "Installing kss-node" section won't make sense until you are familiar with npm.
+If you've never used Node.js, you should read the [npm Quick Start Guide](wiki/npm-Quick-Start-Guide). Feel free to skip over the bits you already know. But the "Installing kss-node" section won't make sense until you are familiar with npm.
 
-Read the [The npm Quick Start Guide](npm-Quick-Start-Guide) 
+Read the [The npm Quick Start Guide](wiki/npm-Quick-Start-Guide) 
 
 ## Installing kss-node
 Now that your project has a package.json and you've set up your Bash command prompt to easily run local node modules, you can install kss-node with:
@@ -81,4 +81,4 @@ If you don't like the way the style guide looks, you have a few options:
     - [have a kss-node template you'd like to share? Add a link to it here.]
 
 ## Sharing your results
-Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page](https://github.com/kss-node/kss-node/wiki/_new).
+Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page](wiki/KSS-style-guide-examples).
