@@ -74,10 +74,11 @@ There's an active discussion about this subject in the [kss-node issue queue](ht
 When kss-node generates a style guide, it uses a default template that looks for Handlebars .hbs files for its HTML source.
 
 If you don't like the way the style guide looks, you have a few options:
+
 1. Help make the default template look better. Seriously, we could use some help and its not that hard!
 2. Create a clone of the default template with `npm --init` which will create a copy of the default template in a new styleguide-template folder. You can then edit those template files and tell kss-node to use your new template with `npm --template path/to/styleguide-template [etc]`
 3. Find a 3rd-party kss-node template to use. Here are a few:
-- [have a kss-node template you'd like to share? Add a link to it here.]
+    - [have a kss-node template you'd like to share? Add a link to it here.]
 
 ## Sharing your results
 Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page]().
