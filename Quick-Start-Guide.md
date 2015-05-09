@@ -7,10 +7,10 @@ Read the [The npm Quick Start Guide](wiki/npm-Quick-Start-Guide)
 ## Installing kss-node
 Now that your project has a package.json and you've set up your Bash command prompt to easily run local node modules, you can install kss-node with:
 ```
-$ npm install --save --dev kss-node
+$ npm install --save --dev kss
 ```
 
-IMO, that's the only way you should ever install kss-node. If you still think you should install kss-node with `npm install -g kss-node`, go back and read the npm primer, as using the `-g` option will cause you problems if you have 2 or more different projects using kss-node.
+IMO, that's the only way you should ever install kss-node. If you still think you should install kss-node with `npm install -g kss`, go back and read the npm primer, as using the `-g` option will cause you problems if you have 2 or more different projects using kss-node.
 
 You can verify kss-node was installed correctly by running:
 ```
