@@ -78,12 +78,12 @@ You install a normal application dependency with:
 ```
 $ npm install --save angular
 ```
-And a development dependency with `--dev`:
+And a development dependency with `--save-dev`:
 ```
-$ npm install --save --dev node-sass
+$ npm install --save-dev node-sass
 ```
 
-If you look inside your package.json file, you'll see a 'dependencies' and a 'devDependencies' section listing the software you installed with `--save`.
+If you look inside your package.json file, you'll see a 'dependencies' and a 'devDependencies' section listing the software you installed with `--save` and `--save-dev`.
 
 ## Sharing a project
 This last tidbit isn't necessary to use kss-node, but its quick to learn and you'll seem like a npm expert if you remember it.
@@ -99,7 +99,7 @@ $ npm init
  # Install software that is required to run your project.
 $ npm install --save angular
  # Install software that is required to develop your project.
-$ npm install --save --dev node-sass
+$ npm install --save-dev node-sass
  # Ensure anyone using this project gets the exact versions of your dependencies.
 $ npm shrinkwrap --dev
  # Install all the dependencies after receiving a project with a package.json and optional npm-shrinkwrap.json:
