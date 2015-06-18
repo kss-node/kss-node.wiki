@@ -55,7 +55,7 @@ That's it! After you open a new terminal window (or re-trigger your bash set up)
 > npm-exec which eslint
 myNewProject/node_modules/.bin/eslint
 ```
-As you can see, the eslint that will be used is the one in `myNewProject/node_modules/.bin`. Sweet.
+As you can see, every time you prefix your command with `npm-exec`, the software used will be the one in `myNewProject/node_modules/.bin`. Sweet.
 
 And it looks like npm will eventually get an "exec" command that will work the same was as this bash alias does. See the [npm issue to add npm-exec](https://github.com/npm/npm/issues/6053) if you are interested.
 
