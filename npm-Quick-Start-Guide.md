@@ -36,9 +36,9 @@ $ $(npm bin)/eslint path-to-my-js-file.js
 
 Ah, you may have noticed why some people want to install eslint globally. `./node_modules/.bin/eslint` is kinda awkward, and `$(npm bin)` is awkward to remember and type. If you just use `npm install -g eslint`, npm will install the eslint software globally and you will only have to type the simpler `eslint path-to-my-js-file.js`.
 
-But, really, don't use the `-g` option. Here's how you get the simplicity of not typing "./node_modules/.bin/" with the advantages of installing things locally:
+But, really, don't use the `-g` option. Here's how (courtesy of [StackExchange](http://stackoverflow.com/questions/9679932/how-to-use-package-installed-locally-in-node-modules)) you get the simplicity of not typing `./node_modules/.bin/` with the advantages of installing things locally:
 
-Edit your ~/.bashrc (or your ~/.bash_profile file if you don't have a .bashrc one) and add this line to the end:
+Edit your `~/.bashrc` (or your `~/.bash_profile` file if you don't have a `.bashrc` one) and add this line to the end:
 ```
 alias npm-exec='PATH=$(npm bin):$PATH'
 ```
