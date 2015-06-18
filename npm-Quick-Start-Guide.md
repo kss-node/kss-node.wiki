@@ -30,27 +30,29 @@ $ cd myNewProject
 $ npm install eslint
  # Run eslint for that project.
 $ ./node_modules/.bin/eslint path-to-my-js-file.js
+ # Or use npm's bin command:
+$ $(npm bin)/eslint path-to-my-js-file.js
 ```
 
-Ah, you may have noticed why some people want to install eslint globally. `./node_modules/.bin/eslint` is kinda awkward. If you just use `npm install -g eslint`, npm will install the eslint software globally and you will only have to type the simpler `eslint path-to-my-js-file.js`.
+Ah, you may have noticed why some people want to install eslint globally. `./node_modules/.bin/eslint` is kinda awkward, and `$(npm bin)` is awkward to remember and type. If you just use `npm install -g eslint`, npm will install the eslint software globally and you will only have to type the simpler `eslint path-to-my-js-file.js`.
 
 But, really, don't use the `-g` option. Here's how you get the simplicity of not typing "./node_modules/.bin/" with the advantages of installing things locally:
 
-Edit your ~/.bash_profile file (or your ~/.bashrc file if you don't have a .bash_profile one) and add this line to the end:
+Edit your ~/.bashrc (or your ~/.bash_profile file if you don't have a .bashrc one) and add this line to the end:
 ```
-$PATH=$(npm bin):$PATH;
+alias npm-exec='PATH=$(npm bin):$PATH'
 ```
 
-That's it! After you open a new terminal window, you can:
+That's it! After you open a new terminal window (or re-trigger your bash set up), you can:
 ```
  # Install eslint locally
 $ cd myNewProject
 $ npm install eslint
  # From the project root or any sub-folder...
 $ cd some/sub/folder
-$ eslint file.js
+$ npm-exec eslint file.js
  # Check which version of eslint is being used with:
-$ which eslint
+$ npm-exec which eslint
 myNewProject/node_modules/.bin/eslint
 ```
 As you can see, the eslint that will be used is the one in `myNewProject/node_modules/.bin`. Sweet.
