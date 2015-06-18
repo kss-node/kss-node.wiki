@@ -57,6 +57,8 @@ myNewProject/node_modules/.bin/eslint
 ```
 As you can see, the eslint that will be used is the one in `myNewProject/node_modules/.bin`. Sweet.
 
+And it looks like npm will eventually get an "exec" command that will work the same was as this bash alias does. See the [npm issue to add npm-exec](https://github.com/npm/npm/issues/6053) if you are interested.
+
 ## Installing a bunch of node modules in a project
 If you are going to install more than one node module in a project, you should get into the habit of creating a package.json file per project. The package.json file is a way to keep track of all the software you install for a project and makes it really easy to re-install them.
 
