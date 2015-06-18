@@ -25,13 +25,13 @@ Because of how useful it is to install something locally, that is npm's default 
 
 ```
  # Go to a new project's folder.
-$ cd myNewProject
+> cd myNewProject
  # Install eslint into that project.
-$ npm install eslint
+> npm install eslint
  # Run eslint for that project.
-$ ./node_modules/.bin/eslint path-to-my-js-file.js
+> ./node_modules/.bin/eslint path-to-my-js-file.js
  # Or use npm's bin command:
-$ $(npm bin)/eslint path-to-my-js-file.js
+> $(npm bin)/eslint path-to-my-js-file.js
 ```
 
 Ah, you may have noticed why some people want to install eslint globally. `./node_modules/.bin/eslint` is kinda awkward, and `$(npm bin)` is awkward to remember and type. If you just use `npm install -g eslint`, npm will install the eslint software globally and you will only have to type the simpler `eslint path-to-my-js-file.js`.
@@ -46,13 +46,13 @@ alias npm-exec='PATH=$(npm bin):$PATH'
 That's it! After you open a new terminal window (or re-trigger your bash set up), you can:
 ```
  # Install eslint locally
-$ cd myNewProject
-$ npm install eslint
+> cd myNewProject
+> npm install eslint
  # From the project root or any sub-folder...
-$ cd some/sub/folder
-$ npm-exec eslint file.js
+> cd some/sub/folder
+> npm-exec eslint file.js
  # Check which version of eslint is being used with:
-$ npm-exec which eslint
+> npm-exec which eslint
 myNewProject/node_modules/.bin/eslint
 ```
 As you can see, the eslint that will be used is the one in `myNewProject/node_modules/.bin`. Sweet.
@@ -64,12 +64,12 @@ For example, you can move the package.json to a new folder and then type `npm in
 
 If you aren't copying a package.json file from somewhere else, you can make your own with:
 ```
-$ npm init
+> npm init
 ```
 
 npm will prompt you for some basic things like project name. Then you can save the names of your node modules when you install them with:
 ```
-$ npm install --save handlebars
+> npm install --save handlebars
 ```
 
 There's one more thing you'll need to understand before we install kss-node, the difference between your application's dependencies and its development dependencies.
@@ -78,11 +78,11 @@ For example, your application may require Angular.js to run and may require CSS 
 
 You install a normal application dependency with:
 ```
-$ npm install --save angular
+> npm install --save angular
 ```
 And a development dependency with `--save-dev`:
 ```
-$ npm install --save-dev node-sass
+> npm install --save-dev node-sass
 ```
 
 If you look inside your package.json file, you'll see a 'dependencies' and a 'devDependencies' section listing the software you installed with `--save` and `--save-dev`.
@@ -95,15 +95,15 @@ If you are sharing a project with Git or some other version control system, the 
 ## npm commands: a recap
 ```
  # Verify you have nothing but npm installed globally.
-$ npm list -g --depth 0
+> npm list -g --depth 0
  # Create a package.json file to keep track of your dependencies.
-$ npm init
+> npm init
  # Install software that is required to run your project.
-$ npm install --save angular
+> npm install --save angular
  # Install software that is required to develop your project.
-$ npm install --save-dev node-sass
+> npm install --save-dev node-sass
  # Ensure anyone using this project gets the exact versions of your dependencies.
-$ npm shrinkwrap --dev
+> npm shrinkwrap --dev
  # Install all the dependencies after receiving a project with a package.json and optional npm-shrinkwrap.json:
-$ npm install
+> npm install
 ```
