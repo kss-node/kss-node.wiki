@@ -14,8 +14,9 @@ IMO, that's the only way you should ever install kss-node. If you still think yo
 
 You can verify kss-node was installed correctly by running:
 ```
-$ kss-node --help
+$ npm-exec kss-node --help
 ```
+Or `./node_modules/.bin/kss-node --help` instead of npm-exec.
 
 ## Adding KSS comments
 It's super easy to add KSS comments. For example:
@@ -33,14 +34,14 @@ That's the simplest KSS comment, but you can learn more about the KSS syntax by 
 ## Running kss-node
 You're finally ready to generate a style guide!
 ```
-$ kss-node --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
+$ npm-exec kss-node --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
 ```
 kss-node will parse your `--source` files and generate a static set of HTML files into the `--destination` folder, including a `<link>` to your project's `--css` file.
 
 ## Running kss-node repeatedly
-All of those command line options can get pretty annoying. So kss-node has the ability to read all of the options from a json file.
+All of those command line options can get pretty annoying. So kss-node has the ability to read all of the options from a JSON file.
 ```
-$ kss-node --config path/to/kss-config.json
+$ npm-exec kss-node --config path/to/kss-config.json
 ```
 Here's an example config file:
 ```json
@@ -64,7 +65,7 @@ Here's an example config file:
 
 You can see a list of all the command line options (which can be put in the kss-config.json file without the `--`) by typing:
 ```
-$ kss-node --help
+$ npm-exec kss-node --help
 ```
 
 ## Integration with Gulp or Grunt
