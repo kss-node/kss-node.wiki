@@ -23,7 +23,7 @@ It's super easy to add KSS comments. For example:
 ```css
 // Hard rules
 //
-// Style guide: base.hr
+// Style guide: hard-rule
 hr {
   border-top: 5px solid #999;
 }
