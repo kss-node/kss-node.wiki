@@ -8,6 +8,8 @@ On Mac OS X, I recommend installing [Homebrew](http://brew.sh/), a package manag
 1. Install Homebrew with: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 2. Install Node.js with: `brew install node`
 
+(I have a monthly reminder to keep all my homebrew packages updated: `brew update` then `brew upgrade`. And `npm install npm -g` and `npm up -g` to update Node.js global packages after updating homebrew's node.js.)
+
 You can find out how to install Node.js on other operating systems on the [Node.js website](https://nodejs.org/download/).
 
 You can test your installation by typing `npm list -g --depth 0`. That will show you a list of what node.js software you have installed _globally_. Right now that list should only include npm.
@@ -36,14 +38,16 @@ Because of how useful it is to install something locally, that is npm's default 
 
 Ah, you may have noticed why some people want to install eslint globally. `./node_modules/.bin/eslint` is kinda awkward, and `$(npm bin)` is awkward to remember and type. If you just use `npm install -g eslint`, npm will install the eslint software globally and you will only have to type the simpler `eslint path-to-my-js-file.js`.
 
-But, really, don't use the `-g` option. Here's how (courtesy of [StackExchange](http://stackoverflow.com/questions/9679932/how-to-use-package-installed-locally-in-node-modules)) you get the simplicity of not typing `./node_modules/.bin/` with the advantages of installing things locally:
+**But, really, don't use the `-g` option.** It looks like npm will _eventually_ ship with an "npm-exec" command so you can type the shorter `npm-exec eslint path-to-my-js-file.js`. See the [npm issue to add npm-exec](https://github.com/npm/npm/issues/6053) if you are interested.
 
-Edit your `~/.bashrc` (or your `~/.bash_profile` file if you don't have a `.bashrc` one) and add this line to the end:
+In the mean time, you can install the `npm-run` command globally and then use it to run your local programs.
+
 ```
-alias npm-exec='PATH=$(npm bin):$PATH'
+> npm install -g npm-run
 ```
 
-That's it! After you open a new terminal window (or re-trigger your bash set up), you can:
+Now you can:
+
 ```
  # Install eslint locally
 > cd myNewProject
