@@ -54,14 +54,12 @@ Now you can:
 > npm install eslint
  # From the project root or any sub-folder...
 > cd some/sub/folder
-> npm-exec eslint file.js
+> npm-run eslint file.js
  # Check which version of eslint is being used with:
-> npm-exec which eslint
+> npm-run which eslint
 myNewProject/node_modules/.bin/eslint
 ```
-As you can see, every time you prefix your command with `npm-exec`, the software used will be the one in `myNewProject/node_modules/.bin`. Sweet.
-
-And it looks like npm will eventually get an "exec" command that will work the same was as this bash alias does. See the [npm issue to add npm-exec](https://github.com/npm/npm/issues/6053) if you are interested.
+As you can see, every time you prefix your command with `npm-run`, the software used will be the one in `myNewProject/node_modules/.bin`. Sweet.
 
 ## Installing a bunch of node modules in a project
 If you are going to install more than one node module in a project, you should get into the habit of creating a package.json file per project. The package.json file is a way to keep track of all the software you install for a project and makes it really easy to re-install them.
