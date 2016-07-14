@@ -96,6 +96,7 @@ If you don't like the way the style guide looks, you have a few options:
     - https://github.com/htanjo/kss-node-template
     - https://github.com/RobLoach/kss-bootstrap
     - https://github.com/1026/kss-node-template-such-as-github
+    - http://stamkracht.github.io/michelangelo/section-settings.html
     - [Have a kss-node template you'd like to share? Add a link to it here.]
 
 ## Sharing your results
