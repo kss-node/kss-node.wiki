@@ -1,10 +1,10 @@
 
-You can add your custom handlebars helper with `--extend` option (or `"extend":` in json config file) with path of directory where are extend files.
+You can add your customized handlebars helper with `--extend` option (or `"extend":` in your json config file), whose value is the path towards the directory where extension files are.
 
 # List icons of a font-icon by example
 
-We want document content of a font-icon:
-character, name and description for each icon.
+We want to document the content of a font-icon:
+character, name and description of each icon.
 
 ```css
 // Icons font
@@ -19,14 +19,14 @@ character, name and description for each icon.
 // Styleguide Icons
 ```
 
-And add Icons as custom block by `--custom` command line option or in json config file:
+And add `Icons` as customized block putting the `--custom` option in the command line or in the json config file:
 ```json
   "custom": [
     "Icons"
   ]
 ```
 
-You need some style in you kss assets scss:
+You need to define some style in your scss of the kss assets:
 ```scss
   .kss-icons {
     padding: 0;
@@ -81,7 +81,7 @@ You need some style in you kss assets scss:
 
 ## The Handlebars way
 
-The handlebars helper file:
+Handlebars helper file:
 ```js
 module.exports = function (Handlebars) {
   'use strict';
@@ -127,7 +127,7 @@ Use it in your kss template (index.hbs in builder):
 
 # The twig way
 
-The twig extend file:
+Twig extension file:
 ```js
 module.exports = function (Twig) {
   'use strict';
@@ -212,6 +212,6 @@ Use it in your kss template (index.twig in builder):
 {% endif %}
 ```
 
-# Customize it in your style
+# Customize it according to the style you wish.
 
 Edit hbs, twig and scss file to customize it as you want.
