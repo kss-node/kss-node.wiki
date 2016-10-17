@@ -16,7 +16,7 @@ You can verify kss-node was installed correctly by running:
 ```
 $ npm-exec kss --help
 ```
-Or `./node_modules/.bin/kss --help` instead of [npm-exec](npm-quick-start-guide#installing-globally-vs-locally).
+Or `./node_modules/.bin/kss-node --help` instead of [npm-exec](npm-quick-start-guide#installing-globally-vs-locally).
 
 ## Adding KSS comments
 It's super easy to add KSS comments. For example:
