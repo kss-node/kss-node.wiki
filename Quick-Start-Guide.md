@@ -100,4 +100,4 @@ If you don't like the way the style guide looks, you have a few options:
     - [Have a kss-node template you'd like to share? Add a link to it here.]
 
 ## Sharing your results
-Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page](KSS-style-guide-examples).
+Have a nice looking publicly-available style guide built with kss-node? Share your results on the [KSS style guide examples page](KSS-style-guide-example-pages).
