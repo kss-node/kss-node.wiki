@@ -1,4 +1,4 @@
-* [Quick Start Guide](wiki/quick-start-guide)
+* [Quick Start Guide](quick-start-guide)
   * [Writing KSS comments](https://github.com/kss-node/kss/blob/spec/SPEC.md)
   * [npm Quick Start Guide](npm-quick-start-guide)
 * Using templates
