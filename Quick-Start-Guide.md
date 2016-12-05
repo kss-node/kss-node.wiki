@@ -14,9 +14,9 @@ IMO, that's the only way you should ever install kss-node. If you still think yo
 
 You can verify kss-node was installed correctly by running:
 ```
-$ npm-exec kss --help
+$ npm-run kss --help
 ```
-Or `./node_modules/.bin/kss-node --help` instead of [npm-exec](npm-quick-start-guide#installing-globally-vs-locally).
+Or `./node_modules/.bin/kss-node --help` instead of [npm-run](npm-quick-start-guide#installing-globally-vs-locally).
 
 ## Adding KSS comments
 It's super easy to add KSS comments. For example:
@@ -34,23 +34,23 @@ That's the simplest KSS comment, but you can learn more about the KSS syntax by 
 ## Running kss-node
 You're finally ready to generate a style guide!
 ```
-$ npm-exec kss --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
+$ npm-run kss --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
 ```
 kss will parse your `--source` files and generate a static set of HTML files into the `--destination` folder, including a `<link>` to your project's `--css` file.
 
 ### Running kss-node < v3.0.0
 ```
-$ npm-exec kss-node --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
+$ npm-run kss-node --source path/to/css-or-sass-etc --destination styleguide --css url/to/css-file
 ```
 
 ## Running kss-node repeatedly
 All of those command line options can get pretty annoying. So kss-node has the ability to read all of the options from a JSON file.
 ```
-$ npm-exec kss --config path/to/kss-config.json
+$ npm-run kss --config path/to/kss-config.json
 ```
 or prior to version 3.0.0
 ```
-$ npm-exec kss-node --config path/to/kss-config.json
+$ npm-run kss-node --config path/to/kss-config.json
 ```
 
 Here's an example config file:
@@ -75,12 +75,12 @@ Here's an example config file:
 
 You can see a list of all the command line options (which can be put in the kss-config.json file without the `--`) by typing:
 ```
-$ npm-exec kss --help
+$ npm-run kss --help
 ```
 
 or with versions prior to 3.0.0
 ```
-$ npm-exec kss-node --help
+$ npm-run kss-node --help
 ```
 ## Integration with Gulp or Grunt
 There's an active discussion about this subject in the [kss-node issue queue](https://github.com/kss-node/kss-node/issues/161).
@@ -91,7 +91,7 @@ When kss generates a style guide, it uses a default builder – *prior to 3.0.0 
 If you don't like the way the style guide looks, you have a few options:
 
 1. Help make the default builder look better. Seriously, we could use some help and it's not that hard!
-2. Create a clone of the default builder with `npm-exec kss --clone` (< 3.0.0 `npm-exec kss-node --init`) which will create a copy of the default builder in a new custom-builder folder. You can then edit those template files and tell kss to use your new builder with `npm-exec kss --builder path/to/custom-builder` (< 3.0.0 `npm-exec kss-node --template path/to/custom-builder`).
+2. Create a clone of the default builder with `npm-run kss --clone` (< 3.0.0 `npm-run kss-node --init`) which will create a copy of the default builder in a new custom-builder folder. You can then edit those template files and tell kss to use your new builder with `npm-run kss --builder path/to/custom-builder` (< 3.0.0 `npm-run kss-node --template path/to/custom-builder`).
 3. Find a 3rd-party kss-node builder to use. Some example for kss-node versions prior 3.0.0 (they might not work with the latest version).
     - https://github.com/htanjo/kss-node-template
     - https://github.com/RobLoach/kss-bootstrap
