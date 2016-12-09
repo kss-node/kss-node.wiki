@@ -6,7 +6,7 @@ After installation, you will be able to type the following into your terminal an
 
 Chances are things aren't quite right &ndash; for one, you'll want to modify the core template to match your site's markup, much like Github did for [its own styleguide](https://github.com/styleguide/css). So, you can create a new template to work on like so:
 
-    kss-node --init [New Template Directory]
+    kss-node --clone [New Template Directory]
     cd [New Template Directory]
 
 In this new directory you'll find a file called `index.html`. This is the main template file, used to generate all of your style guide pages. There's also a directory called `public`, which is copied over to your generated style guide and helpful for including external assets such as images or JavaScript files. Play around with these, and once you've made your changes, you can just use the `--template` flag to substitute the default template with your own:
