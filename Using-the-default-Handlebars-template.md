@@ -6,7 +6,7 @@ The default template (generator/Handlerbars/template) uses the default Handlebar
 
 With the `--helpers [directory]` option, there is a simple way of loading these.
 
-The Handlebars generator will scan the directory specified with `--helpers` and will `require()` each `.js` file in that directory, calling each file's `register()` method with the global `Handlebars` object as its only parameter.
+The Handlebars generator will scan the directory specified with `--helpers` and will `require()` each `.js` file in that directory, calling each file's returned function with the global `Handlebars` object as its only parameter.
 
 Here's an example **my-helpers/foo.js**:
 
