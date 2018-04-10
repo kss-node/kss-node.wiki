@@ -14,7 +14,7 @@ IMO, that's the only way you should ever install kss-node. If you still think yo
 
 You can verify kss-node was installed correctly by running:
 ```
-$ npm-run kss --help
+$ npm run kss --help
 ```
 Or `./node_modules/.bin/kss --help` instead of [npm-run](npm-quick-start-guide#installing-globally-vs-locally).
 
