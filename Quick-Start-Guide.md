@@ -12,9 +12,9 @@ $ npm install --save-dev kss
 
 IMO, that's the only way you should ever install kss-node. If you still think you should install kss-node with `npm install -g kss`, go back and read the npm primer, as using the `-g` option will cause you problems if you have 2 or more different projects using kss-node.
 
-You can verify kss-node was installed correctly by running:
+You can verify kss-node was installed correctly by using [npm-run](https://www.npmjs.com/package/npm-run):
 ```
-$ npm run kss --help
+$ npm-run kss --help
 ```
 Or `./node_modules/.bin/kss --help` instead of [npm-run](npm-quick-start-guide#installing-globally-vs-locally).
 
