@@ -9,6 +9,10 @@ Chances are things aren't quite right &ndash; for one, you'll want to modify the
     kss-node --clone [New Template Directory]
     cd [New Template Directory]
 
+if you want to clone a builder other than the default builder, then specify it using `--builder` 
+`
+kss --clone --builder=node_modules/kss/builder/twig/
+`
 In this new directory you'll find a file called `index.html`. This is the main template file, used to generate all of your style guide pages. There's also a directory called `public`, which is copied over to your generated style guide and helpful for including external assets such as images or JavaScript files. Play around with these, and once you've made your changes, you can just use the `--builder` flag to substitute the default template with your own:
 
     kss-node --source [Stylesheet Directory] --destination [Output Directory] --css [URL to CSS File] --builder [Template Directory]
