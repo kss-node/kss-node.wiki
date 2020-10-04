@@ -6,7 +6,7 @@ Drupal [Guru Theme](https://www.drupal.org/sandbox/digitaldonkey/2599668) based 
 
 ### Michelangelo
 - [Michelangelo theme docs](https://www.npmjs.com/package/michelangelo)
-- [Michelangelo theme demo](http://stamkracht.github.io/michelangelo/section-settings.html)
+- [Michelangelo theme demo](http://jordypouw.github.io/michelangelo/section-settings.html)
 
 ### Karl Kaufmann Online
 [Branding and Style Guide](https://karlkaufmann.com/themes/custom/kk_theme/styleguide/index.html)
