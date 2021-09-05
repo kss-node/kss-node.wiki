@@ -1,9 +1,11 @@
 Welcome to the kss-node wiki!
 
-* [Quick Start Guide](wiki/quick-start-guide)
-  * Writing KSS comments: [Annotated KSS spec](https://github.com/kss-node/kss/blob/spec/SPEC.md) (external link)
-  * [npm Quick Start Guide](wiki/npm-quick-start-guide)
+* [[Quick Start Guide]]
+  * [Writing KSS comments](https://github.com/kss-node/kss/blob/spec/SPEC.md)(external link)
+  * [[npm Quick Start Guide]]
 * Using templates
-  * [Using the default Handlebars template](wiki/Using-the-default-Handlebars-template)
-  * [Creating Custom Templates (Builders)](wiki/Using-custom-templates)
-* [JavaScript API](http://kss-node.github.io/kss-node/section-javascript-api.html) (external link)
+  * [[Using the default Handlebars template]]
+  * [[Creating Custom Templates|Using-custom-templates]]
+  * [[Extend template for a custom block]]
+* [JavaScript API](http://kss-node.github.io/kss-node/section-javascript-api.html)(external link)
+* [[Examples|KSS-style-guide-example-pages]]
